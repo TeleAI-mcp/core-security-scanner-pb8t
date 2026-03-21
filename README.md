@@ -1,2 +1,3 @@
-# core-security-scanner-pb8t
-Automated issue comment bot repository
+# Core Security Scanner Pb8T
+
+Automated issue comment bot repository.
